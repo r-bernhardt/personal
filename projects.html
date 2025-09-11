@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rebecca Bernhardt · Portfolio · Projects</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <style>
+        /* Simple styling for the extra project details */
+        .project-details {
+            display: none;
+            /* Hidden by default */
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #f1f1f1;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+
+        .toggle-details {
+            color: #0066cc;
+            cursor: pointer;
+            text-decoration: underline;
+        }
+
+        /* Styling for the Repo link */
+        .repo-link {
+            color: #0066cc;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .repo-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container nav">
+            <a class="brand" href="index.html">Rebecca Bernhardt</a>
+            <nav class="top-nav">
+                <a href="index.html">Home</a>
+                <a href="projects.html">Projects</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+    <main class="container">
+        <h1>Projects</h1>
+        <p>Course and personal projects. New items will be added as they are completed.</p>
+        <section class="grid">
+            <article class="card">
+                <h3>Secure Login Form (Demo)</h3>
+                <p>Accessible, semantic login form with client-side validation planned for later.</p>
+                <div class="tags">
+                    <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Forms</span>
+                </div>
+                <p><a href="#">View details</a> · <a href="#" class="repo-link">Repo</a></p>
+            </article>
+            <article class="card">
+                <img src="assets/img/project1.png" alt="Screenshot of portfolio site" class="card-img">
+                <h3>Portfolio Site</h3>
+                <p>This website. Multi-page layout, CSS-only responsive nav, published via GitHub Pages.</p>
+                <div class="tags">
+                    <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">GitHub Pages</span>
+                </div>
+                <p><a href="#" class="toggle-details" id="viewDetailsBtn">View details</a> · <a href="#"
+                        class="repo-link">Repo</a></p>
+
+                <!-- Hidden details -->
+                <div id="projectDetails" class="project-details">
+                    <p>The first project is related to developing a single web page using only two technologies: HTML
+                        and CSS.</p>
+                    <p>The project consists of creating a single web page with a menu at the top known as a Navigation
+                        Bar. It includes:</p>
+                    <ul>
+                        <li>Text describing yourself</li>
+                        <li>Text describing the project</li>
+                        <li>Two images: One image of yourself and one image related to the project</li>
+                    </ul>
+                    <p><a href="#" class="toggle-details" id="hideDetailsBtn">Hide details</a></p>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <small>© 2025 Rebecca Bernhardt. All rights reserved.</small>
+        </div>
+    </footer>
+
+    <script>
+        // Get the elements for toggling the details
+        var viewDetailsBtn = document.getElementById("viewDetailsBtn");
+        var hideDetailsBtn = document.getElementById("hideDetailsBtn");
+        var projectDetails = document.getElementById("projectDetails");
+
+        // When the "View details" link is clicked, show the details
+        viewDetailsBtn.onclick = function () {
+            projectDetails.style.display = "block"; // Show the details
+            viewDetailsBtn.style.display = "none"; // Hide the "View details" link
+        }
+
+        // When the "Hide details" link is clicked, hide the details
+        hideDetailsBtn.onclick = function () {
+            projectDetails.style.display = "none"; // Hide the details
+            viewDetailsBtn.style.display = "inline"; // Show the "View details" link
+        }
+    </script>
+</body>
+
+</html>

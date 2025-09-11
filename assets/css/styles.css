@@ -1,4 +1,4 @@
-root {
+:root {
     --bg: #ffffff;
     --text: #222;
     --muted: #5b5b5b;
@@ -118,36 +118,45 @@ main.container {
     text-decoration: none;
 }
 
+.card-img {
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius) var(--radius) 0 0;
+    margin-bottom: .75rem;
+    display: block;
+}
+
+/* Intro Section */
 .intro {
     display: flex;
-    align-items: center; /* vertically align image and text */
-    gap: 20px; /* spacing between image and text */
+    align-items: center;
+    /* vertically align image and text */
+    gap: 20px;
+    /* spacing between image and text */
     margin: 20px 0;
-    }
-    .profile-pic {
+}
+
+.profile-pic {
     width: 150px;
     height: 150px;
-    border-radius: 50%; /* circular image */
-    object-fit: cover; /* ensures proper scaling */
-    flex-shrink: 0; /* prevents image from shrinking */
-    }
-    .intro-text h1 {
+    border-radius: 50%;
+    /* circular image */
+    object-fit: cover;
+    /* ensures proper scaling */
+    flex-shrink: 0;
+    /* prevents image from shrinking */
+}
+
+.intro-text h1 {
     margin: 0;
     font-size: 2rem;
-    }
-    .intro-text p {
+}
+
+.intro-text p {
     margin-top: 8px;
     font-size: 1.2rem;
     color: #444;
-    }
-
-    .card-img {
-        width: 100%; /* fills the card’s width */
-        height: auto; /* keeps aspect ratio */
-        border-radius: var(--radius) var(--radius) 0 0; /* round top corners */
-        margin-bottom: .75rem; /* space between image and text */
-        display: block;
-        }
+}
 
 /* Responsive: stack nav & 2/1-column grid without JS */
 @media (max-width: 820px) {
